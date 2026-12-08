@@ -44,7 +44,8 @@ Jika Anda ingin menjalankan aplikasi langsung menggunakan Python:
 
 ## ☕ Dukungan Pengembangan
 Jika aplikasi ini membantu mempercepat pekerjaan Anda, dukungan secangkir kopi sangat berarti untuk pengembangan fitur selanjutnya melalui **Trakteer**:
-* 🔗 [trakteer.id/officialchivers]([https://trakteer.id](https://trakteer.id/officialchivers/gift))
+* 🔗 Dukungan Pengembangan:
+https://trakteer.id/officialchivers
 
 ---
 
